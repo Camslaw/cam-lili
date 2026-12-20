@@ -29,8 +29,12 @@
     white-space: nowrap;
 }
 
-.logo-bow {
+.logo-heart {
+    display: inline-block;
     font-size: 1.8rem;
+    line-height: 1;
+    color: var(--color-deep-blue);
+    flex: none;
 }
 
 .main-nav {
@@ -93,6 +97,11 @@
 .footer-decoration {
     font-size: 1.4rem;
     margin-bottom: 12px;
+}
+
+.footer-decoration .logo-heart {
+    font-size: 1.4rem;
+    vertical-align: middle;
 }
 
 .footer-logo {
