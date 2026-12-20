@@ -1,0 +1,113 @@
+/* ========================================
+   SHARED COMPONENTS
+======================================== */
+
+/* Navigation */
+
+.site-header {
+    position: relative;
+    z-index: 2;
+
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 14px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-family: var(--font-script);
+    font-size: 2.4rem;
+    color: var(--color-deep-blue);
+    white-space: nowrap;
+}
+
+.logo-bow {
+    font-size: 1.8rem;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.main-nav a {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+
+    color: var(--color-ink);
+
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: var(--color-dusty-blue);
+}
+
+/* Decorative section heading */
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-family: var(--font-script);
+    font-size: 3rem;
+    font-weight: normal;
+    color: var(--color-deep-blue);
+    white-space: nowrap;
+}
+
+.title-line {
+    width: 120px;
+    height: 1px;
+    background: var(--color-dusty-blue);
+}
+
+/* Footer */
+
+.site-footer {
+    position: relative;
+    padding: 50px 20px 35px;
+
+    text-align: center;
+
+    background-color: var(--color-powder-blue);
+    border-top: 5px double var(--color-paper);
+    color: var(--color-deep-blue);
+}
+
+.footer-decoration {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.footer-logo {
+    font-family: var(--font-script);
+    font-size: 3rem;
+}
+
+.footer-caption {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    display: block;
+    margin-top: 18px;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+}
