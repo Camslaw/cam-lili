@@ -3,7 +3,7 @@
 ======================================== */
 
 // Replace with your official anniversary date.
-const relationshipStartDate = new Date("2023-08-20T00:00:00");
+const relationshipStartDate = new Date("2025-12-06T00:00:00");
 
 function updateDaysTogether() {
     const today = new Date();

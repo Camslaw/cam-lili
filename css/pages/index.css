@@ -353,7 +353,7 @@
     position: relative;
 
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
@@ -398,7 +398,7 @@
     margin-top: 5px;
 
     font-family: var(--font-heading);
-    font-size: 1rem;
+    font-size: 1.1rem;
     font-style: italic;
     color: var(--color-deep-blue);
 }
