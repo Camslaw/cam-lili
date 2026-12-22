@@ -1,0 +1,325 @@
+/* OUR STORY */
+
+.story-hero {
+    min-height: 390px;
+}
+
+.story-hero .hero-inner {
+    max-width: 760px;
+    padding: 48px 25px;
+}
+
+.story-hero .hero-heart {
+    max-width: 500px;
+    padding: 30px 35px 20px;
+}
+
+.story-hero h1 span {
+    display: inline;
+}
+
+.story-hero .hero-small-flower {
+    margin-bottom: 4px;
+}
+
+.story-hero .hero-heart-icon {
+    margin-top: 5px;
+}
+
+.story-hero .hero-subtitle {
+    margin-top: 21px;
+}
+
+.story-section {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 48px 35px 20px;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.story-card {
+    position: relative;
+    min-height: 205px;
+    padding: 22px;
+    display: grid;
+    grid-template-columns: minmax(120px, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 15px;
+    background: var(--color-paper);
+    border: 2px solid var(--color-lace);
+    outline: 1px solid var(--color-light-blue);
+    outline-offset: 4px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px rgba(76, 99, 118, 0.08);
+}
+
+.story-art {
+    width: 100%;
+    max-width: 165px;
+    margin: 0 auto;
+}
+
+.story-art svg {
+    display: block;
+    width: 100%;
+    overflow: visible;
+}
+
+.story-copy {
+    color: var(--color-deep-blue);
+}
+
+.story-flower {
+    display: block;
+    margin-bottom: 1px;
+    color: var(--color-dusty-blue);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.story-copy h2 {
+    margin-bottom: 9px;
+    font-family: var(--font-script);
+    font-size: clamp(2rem, 3.2vw, 2.55rem);
+    font-weight: normal;
+    line-height: 1.08;
+}
+
+.story-copy h2 span {
+    font-family: var(--font-heading);
+    font-size: 0.75em;
+}
+
+.story-copy p {
+    color: var(--color-ink);
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-style: italic;
+    line-height: 1.45;
+}
+
+.story-art .branch,
+.story-art .sprig {
+    fill: none;
+    stroke: #718e83;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.story-art .blossom {
+    fill: #9ab6cb;
+    stroke: #6f8da5;
+    stroke-width: 1;
+}
+
+.story-art .blossom circle,
+.story-art .flower-center {
+    fill: #e2bd82;
+    stroke: #a68b66;
+}
+
+.story-art .bunny {
+    fill: #eee1d0;
+    stroke: #bda990;
+    stroke-width: 1.5;
+}
+
+.story-art .bunny-mark {
+    fill: none;
+    stroke: #cfb8a0;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+}
+
+.story-art .eye {
+    fill: #6b5d51;
+}
+
+.teacups .steam,
+.teacups .table,
+.teacups .stamp-mark {
+    fill: none;
+    stroke: #b7aca0;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.teacups .handle,
+.teacups .cup,
+.teacups .cup-rim {
+    fill: #f3eadc;
+    stroke: #a99882;
+    stroke-width: 2;
+}
+
+.teacups .cup-flower {
+    fill: #a9c3d3;
+    stroke: #7894aa;
+    stroke-width: 0.8;
+}
+
+.teacups .flower-center {
+    fill: #d7b57d;
+}
+
+.postcard .postcard {
+    fill: #f9f4e9;
+    stroke: #c2ad92;
+    stroke-width: 3;
+}
+
+.postcard .sky {
+    fill: #b8d0df;
+}
+
+.postcard .mountain-back {
+    fill: #839caf;
+}
+
+.postcard .snow {
+    fill: #f4f3eb;
+}
+
+.postcard .mountain-front {
+    fill: #718b82;
+}
+
+.postcard .meadow {
+    fill: #d4d7b4;
+}
+
+.postcard .meadow-line {
+    fill: none;
+    stroke: #a8ad84;
+    stroke-width: 2;
+}
+
+.postcard .stamp {
+    fill: #f6f0e5;
+    stroke: #a89075;
+    stroke-width: 1.6;
+}
+
+.postcard .stamp-mark {
+    stroke: #a89075;
+    stroke-width: 1.4;
+}
+
+.books .book {
+    fill: #d8c8b3;
+    stroke: #9f8c74;
+    stroke-width: 2;
+    stroke-linejoin: round;
+}
+
+.books .pages {
+    fill: #f1e7d7;
+    stroke: #c0ad94;
+    stroke-width: 1.2;
+}
+
+.books .ribbon,
+.books .ribbon-knot {
+    fill: #9fb9cd;
+    stroke: #7894aa;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+}
+
+.story-closing {
+    padding: 12px 20px 50px;
+    color: var(--color-deep-blue);
+    text-align: center;
+}
+
+.story-closing span {
+    color: var(--color-dusty-blue);
+    font-size: 1.5rem;
+}
+
+.story-closing p {
+    font-family: var(--font-script);
+    font-size: 2.3rem;
+}
+
+@media (max-width: 900px) {
+    .story-card {
+        padding: 19px 16px;
+        grid-template-columns: minmax(95px, 0.8fr) minmax(0, 1.2fr);
+        gap: 10px;
+    }
+
+    .story-copy h2 {
+        font-size: clamp(1.8rem, 3.6vw, 2.2rem);
+    }
+
+    .story-copy p {
+        font-size: 1.05rem;
+    }
+}
+
+@media (max-width: 650px) {
+    .story-hero {
+        min-height: 360px;
+    }
+
+    .story-hero .hero-heart {
+        padding: 28px 20px 18px;
+    }
+
+    .story-hero .hero-subtitle {
+        font-size: 1.05rem;
+    }
+
+    .story-section {
+        padding: 38px 28px 18px;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 27px;
+    }
+
+    .story-card {
+        width: 100%;
+        max-width: 470px;
+        min-height: 190px;
+        margin: 0 auto;
+        padding: 20px;
+        grid-template-columns: minmax(120px, 0.9fr) minmax(0, 1.1fr);
+    }
+
+    .story-copy h2 {
+        font-size: clamp(2rem, 7vw, 2.5rem);
+    }
+
+    .story-copy p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .story-section {
+        padding-right: 22px;
+        padding-left: 22px;
+    }
+
+    .story-card {
+        grid-template-columns: 0.82fr 1.18fr;
+        gap: 8px;
+        padding: 18px 14px;
+    }
+
+    .story-copy h2 {
+        font-size: 1.9rem;
+    }
+
+    .story-copy p {
+        font-size: 1rem;
+    }
+}
